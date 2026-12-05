@@ -1,0 +1,78 @@
+{
+  "_说明": "朝代为顶层 key，patterns 数组里每条是一个纹样。image 路径相对 patterns/ 目录。字段照抄样例，不要增删。",
+  "战国": {
+    "name": "战国",
+    "patterns": [
+      {
+        "id": "0001",
+        "name": "涡形卷云纹",
+        "category": "云纹",
+        "dynasty": "战国",
+        "artifact": "金银错铜壶",
+        "origin": "",
+        "image": "images/0001.png",
+        "tags": ["云纹", "卷云纹", "战国", "金银错", "铜壶"]
+      },
+      {
+        "id": "0002",
+        "name": "凤鸟卷云纹",
+        "category": "云纹",
+        "dynasty": "战国",
+        "artifact": "漆器",
+        "origin": "湖北荆门郭店楚墓出土",
+        "image": "images/0002.png",
+        "tags": ["云纹", "凤鸟", "战国", "漆器", "郭店楚墓"]
+      },
+      {
+        "id": "0003",
+        "name": "菱形旋涡连续卷云纹",
+        "category": "云纹",
+        "dynasty": "战国",
+        "artifact": "漆器",
+        "origin": "",
+        "image": "images/0003.png",
+        "tags": ["云纹", "卷云纹", "菱形", "战国", "漆器"]
+      },
+      {
+        "id": "0004",
+        "name": "云雷纹",
+        "category": "云纹",
+        "dynasty": "战国",
+        "artifact": "铜器",
+        "origin": "",
+        "image": "images/0004.png",
+        "tags": ["云纹", "云雷纹", "战国", "铜器"]
+      },
+      {
+        "id": "0005",
+        "name": "变形云雷纹",
+        "category": "云纹",
+        "dynasty": "战国",
+        "artifact": "铜器",
+        "origin": "",
+        "image": "images/0005.png",
+        "tags": ["云纹", "云雷纹", "变形", "战国", "铜器"]
+      },
+      {
+        "id": "0006",
+        "name": "正反卷云纹",
+        "category": "云纹",
+        "dynasty": "战国",
+        "artifact": "金银错铜带钩",
+        "origin": "",
+        "image": "images/0006.png",
+        "tags": ["云纹", "卷云纹", "战国", "金银错", "铜带钩"]
+      },
+      {
+        "id": "0007",
+        "name": "云头卷云纹",
+        "category": "云纹",
+        "dynasty": "战国",
+        "artifact": "金银错铜带钩",
+        "origin": "",
+        "image": "images/0007.png",
+        "tags": ["云纹", "云头纹", "战国", "金银错", "铜带钩"]
+      }
+    ]
+  }
+}
