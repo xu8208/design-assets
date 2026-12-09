@@ -1,0 +1,254 @@
+{
+  "id": 50,
+  "name": "岩石蓝",
+  "name_en": "Rock Blue",
+  "category": "蓝色系",
+  "source_page": "色005-色006（拍摄文件号，原书页码待核）",
+  "main_color": {
+    "cmyk": "57-28-16-3",
+    "rgb": "117-158-188",
+    "hex": "#759EBC"
+  },
+  "swatch_count": 39,
+  "swatches": [
+    {
+      "cmyk": "57-28-16-3",
+      "rgb": "117-158-188",
+      "hex": "#759EBC",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "20-0-50-0",
+      "rgb": "216-230-152",
+      "hex": "#D8E698",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "12-38-16-0",
+      "rgb": "224-175-186",
+      "hex": "#E0AFBA",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "5-10-20-5",
+      "rgb": "237-225-203",
+      "hex": "#EDE1CB",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "2-2-55-0",
+      "rgb": "255-243-140",
+      "hex": "#FFF38C",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "0-25-60-0",
+      "rgb": "251-203-114",
+      "hex": "#FBCB72",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "29-0-33-0",
+      "rgb": "193-224-188",
+      "hex": "#C1E0BC",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "24-30-38-0",
+      "rgb": "203-181-156",
+      "hex": "#CBB59C",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "19-36-15-3",
+      "rgb": "207-172-186",
+      "hex": "#CFACBA",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "25-73-29-5",
+      "rgb": "189-93-125",
+      "hex": "#BD5D7D",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "30-67-53-40",
+      "rgb": "133-74-71",
+      "hex": "#854A47",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "94-60-10-2",
+      "rgb": "0-93-161",
+      "hex": "#005DA1",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "0-36-51-0",
+      "rgb": "247-183-127",
+      "hex": "#F7B77F",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "0-0-24-3",
+      "rgb": "252-248-208",
+      "hex": "#FCF8D0",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "62-11-26-0",
+      "rgb": "95-178-189",
+      "hex": "#5FB2BD",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "25-60-0-0",
+      "rgb": "195-123-177",
+      "hex": "#C37BB1",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "75-75-45-0",
+      "rgb": "90-79-110",
+      "hex": "#5A4F6E",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "0-50-36-39",
+      "rgb": "174-111-102",
+      "hex": "#AE6F66",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "6-28-59-1",
+      "rgb": "238-194-115",
+      "hex": "#EEC273",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "14-1-38-0",
+      "rgb": "228-236-179",
+      "hex": "#E4ECB3",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "40-92-82-24",
+      "rgb": "141-42-44",
+      "hex": "#8D2A2C",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "12-31-32-2",
+      "rgb": "224-186-165",
+      "hex": "#E0BAA5",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "28-44-40-13",
+      "rgb": "177-140-129",
+      "hex": "#B18C81",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "36-37-41-16",
+      "rgb": "158-143-129",
+      "hex": "#9E8F81",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "30-16-14-0",
+      "rgb": "189-202-210",
+      "hex": "#BDCAD2",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "3-31-36-0",
+      "rgb": "243-193-160",
+      "hex": "#F3C1A0",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "30-4-22-0",
+      "rgb": "190-220-207",
+      "hex": "#BEDCCF",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "38-28-52-26",
+      "rgb": "142-142-108",
+      "hex": "#8E8E6C",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "3-12-39-4",
+      "rgb": "243-222-166",
+      "hex": "#F3DEA6",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "46-64-52-31",
+      "rgb": "122-82-83",
+      "hex": "#7A5253",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "93-74-36-30",
+      "rgb": "13-59-97",
+      "hex": "#0D3B61",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "80-100-0-10",
+      "rgb": "117-158-188",
+      "hex": "#759EBC",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "57-28-16-3",
+      "rgb": "186-196-170",
+      "hex": "#BAC4AA",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "32-17-36-0",
+      "rgb": "0-156-145",
+      "hex": "#009C91",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "88-10-50-0",
+      "rgb": "168-0-99",
+      "hex": "#A80063",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "88-88-35-29",
+      "rgb": "46-42-91",
+      "hex": "#2E2A5B",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "100-33-40-11",
+      "rgb": "0-117-137",
+      "hex": "#007589",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "51-91-66-31",
+      "rgb": "115-39-57",
+      "hex": "#732739",
+      "cmyk_ok": true
+    },
+    {
+      "cmyk": "42-49-21-21",
+      "rgb": "141-116-141",
+      "hex": "#8D748D",
+      "cmyk_ok": true
+    }
+  ],
+  "source_files": [
+    "色005.png",
+    "色006.png"
+  ],
+  "note": "CMYK/RGB 由 macOS Vision OCR 提取并按坐标配对，HEX 由 RGB 脚本换算；图片为逆时针转正后的扫描页。数字未经逐字人工复核，使用前请对照原书核对关键色值。"
+}
