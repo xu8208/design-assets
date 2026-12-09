@@ -47,14 +47,14 @@
 
 仓库公开后，任何能联网的 AI 都能直读，设计师不用下载或拷贝。
 
-- 仓库根：`https://github.com/<用户名>/<仓库名>`
-- 本文件直读：`https://raw.githubusercontent.com/<用户名>/<仓库名>/main/README.md`
-- 任意文件：把 catalog「路径」列拼到 `https://raw.githubusercontent.com/<用户名>/<仓库名>/main/` 后面
+- 仓库根：`https://github.com/xu8208/design-assets`
+- 本文件直读：`https://raw.githubusercontent.com/xu8208/design-assets/main/README.md`
+- 任意文件：把 catalog「路径」列拼到 `https://raw.githubusercontent.com/xu8208/design-assets/main/` 后面
 
 设计师只发这一句：
 
 ```
-请读取 https://raw.githubusercontent.com/<用户名>/<仓库名>/main/README.md
+请读取 https://raw.githubusercontent.com/xu8208/design-assets/main/README.md
 按里面的规则，帮我：<填写需求>
 ```
 
